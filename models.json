@@ -6,8 +6,8 @@
       "version": "soniq-assistant-v2-2026.07.15",
       "sizeBytes": 2556139456,
       "sha256": "9d7dd69199925baaad2958cf736a6565812874ca36d8a304fe1426988d860de7",
-      "url": "kaggle://soniqinfotech/soniq-india-gemma4-litert-v2/soniq-india-gemma4-v2.litertlm",
-      "pageUrl": "https://www.kaggle.com/datasets/soniqinfotech/soniq-india-gemma4-litert-v2"
+      "url": "https://huggingface.co/rushabh13/soniq-assistant-v2/resolve/main/soniq-assistant-v2.litertlm",
+      "pageUrl": "https://huggingface.co/rushabh13/soniq-assistant-v2"
     }
   ]
 }
